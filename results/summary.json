@@ -1,0 +1,43 @@
+{
+  "n_rows": 40,
+  "n_projects": {
+    "PrAG": 11,
+    "PrWF": 9
+  },
+  "totals": {
+    "Initiation (including requirements)": 142,
+    "Planning": 139,
+    "Execution, Monitoring and Controlling": 317,
+    "Closing": 61,
+    "Software Design": 95,
+    "Software Construction": 1510,
+    "Software Testing": 159,
+    "Software Release": 83,
+    "Software Maintenance": 34,
+    "Representative": 1775,
+    "Directive": 1893,
+    "Commissive": 215,
+    "Expressive": 648
+  },
+  "msgs_by_group": {
+    "PrAG/Formal (Insite)": 318,
+    "PrAG/Informal (Teams)": 3306,
+    "PrWF/Formal (Insite)": 776,
+    "PrWF/Informal (Teams)": 131
+  },
+  "informal_share": {
+    "med_AG": 0.9722863741339491,
+    "med_WF": 0.2,
+    "p": 0.0014183225546052331,
+    "effect": 0.8585858585858586
+  },
+  "spearman_vol_jsd": {
+    "rho": -0.524812030075188,
+    "p": 0.017508741658873818
+  },
+  "normality_share_p_lt_05": 0.5769230769230769,
+  "normality_n": 52,
+  "n_tests": 78,
+  "n_sig_raw": 20,
+  "n_sig_holm": 5
+}

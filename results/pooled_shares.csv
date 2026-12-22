@@ -1,0 +1,53 @@
+dim,group,cat,n,pct
+PMLC,PrAG/Formal (Insite),Initiation (including requirements),18,15.126050420168067
+PMLC,PrAG/Formal (Insite),Planning,17,14.285714285714286
+PMLC,PrAG/Formal (Insite),"Execution, Monitoring and Controlling",74,62.18487394957983
+PMLC,PrAG/Formal (Insite),Closing,10,8.403361344537815
+PMLC,PrAG/Informal (Teams),Initiation (including requirements),83,32.549019607843135
+PMLC,PrAG/Informal (Teams),Planning,19,7.450980392156863
+PMLC,PrAG/Informal (Teams),"Execution, Monitoring and Controlling",124,48.627450980392155
+PMLC,PrAG/Informal (Teams),Closing,29,11.372549019607844
+PMLC,PrWF/Formal (Insite),Initiation (including requirements),33,12.790697674418604
+PMLC,PrWF/Formal (Insite),Planning,95,36.82170542635659
+PMLC,PrWF/Formal (Insite),"Execution, Monitoring and Controlling",113,43.798449612403104
+PMLC,PrWF/Formal (Insite),Closing,17,6.589147286821706
+PMLC,PrWF/Informal (Teams),Initiation (including requirements),8,29.62962962962963
+PMLC,PrWF/Informal (Teams),Planning,8,29.62962962962963
+PMLC,PrWF/Informal (Teams),"Execution, Monitoring and Controlling",6,22.22222222222222
+PMLC,PrWF/Informal (Teams),Closing,5,18.51851851851852
+SDLC,PrAG/Formal (Insite),Software Design,8,4.0
+SDLC,PrAG/Formal (Insite),Software Construction,127,63.5
+SDLC,PrAG/Formal (Insite),Software Testing,24,12.0
+SDLC,PrAG/Formal (Insite),Software Release,41,20.5
+SDLC,PrAG/Formal (Insite),Software Maintenance,0,0.0
+SDLC,PrAG/Informal (Teams),Software Design,71,5.725806451612903
+SDLC,PrAG/Informal (Teams),Software Construction,1147,92.5
+SDLC,PrAG/Informal (Teams),Software Testing,12,0.967741935483871
+SDLC,PrAG/Informal (Teams),Software Release,8,0.6451612903225806
+SDLC,PrAG/Informal (Teams),Software Maintenance,2,0.16129032258064516
+SDLC,PrWF/Formal (Insite),Software Design,9,2.2222222222222223
+SDLC,PrWF/Formal (Insite),Software Construction,215,53.08641975308642
+SDLC,PrWF/Formal (Insite),Software Testing,117,28.88888888888889
+SDLC,PrWF/Formal (Insite),Software Release,32,7.901234567901234
+SDLC,PrWF/Formal (Insite),Software Maintenance,32,7.901234567901234
+SDLC,PrWF/Informal (Teams),Software Design,7,19.444444444444443
+SDLC,PrWF/Informal (Teams),Software Construction,21,58.333333333333336
+SDLC,PrWF/Informal (Teams),Software Testing,6,16.666666666666668
+SDLC,PrWF/Informal (Teams),Software Release,2,5.555555555555555
+SDLC,PrWF/Informal (Teams),Software Maintenance,0,0.0
+SpeechActs,PrAG/Formal (Insite),Representative,182,57.23270440251572
+SpeechActs,PrAG/Formal (Insite),Directive,120,37.735849056603776
+SpeechActs,PrAG/Formal (Insite),Commissive,9,2.830188679245283
+SpeechActs,PrAG/Formal (Insite),Expressive,7,2.20125786163522
+SpeechActs,PrAG/Informal (Teams),Representative,1142,34.54325468844525
+SpeechActs,PrAG/Informal (Teams),Directive,1453,43.95039322444041
+SpeechActs,PrAG/Informal (Teams),Commissive,163,4.930429522081065
+SpeechActs,PrAG/Informal (Teams),Expressive,548,16.575922565033274
+SpeechActs,PrWF/Formal (Insite),Representative,421,54.25257731958763
+SpeechActs,PrWF/Formal (Insite),Directive,250,32.21649484536083
+SpeechActs,PrWF/Formal (Insite),Commissive,37,4.768041237113402
+SpeechActs,PrWF/Formal (Insite),Expressive,68,8.762886597938145
+SpeechActs,PrWF/Informal (Teams),Representative,30,22.900763358778626
+SpeechActs,PrWF/Informal (Teams),Directive,70,53.43511450381679
+SpeechActs,PrWF/Informal (Teams),Commissive,6,4.580152671755725
+SpeechActs,PrWF/Informal (Teams),Expressive,25,19.083969465648856
